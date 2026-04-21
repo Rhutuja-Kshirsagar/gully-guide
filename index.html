@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gully Guide — Ghumo Aur Ghumo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <a class="logo" href="#hero">Gully<span>Guide</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#register">Become a Guide</a></li>
+      <li><a href="#booking">Book</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-cta" onclick="scrollTo('#booking')">Find a Guide</button>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" onclick="closeMenu()">About</a>
+    <a href="#features" onclick="closeMenu()">Features</a>
+    <a href="#register" onclick="closeMenu()">Become a Guide</a>
+    <a href="#booking" onclick="closeMenu()">Book a Guide</a>
+    <a href="#contact" onclick="closeMenu()">Contact</a>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-pattern"></div>
+    <div class="hero-content">
+      <div class="hero-badge">Now in Nashik, Pune & Mumbai</div>
+      <h1>Ghumo<br><span class="accent">Aur Ghumao</span></h1>
+      <p class="hero-sub">Discover hidden lanes, secret dhabas, and untold stories. Connect with local guides who know
+        every gully like the back of their hand.</p>
+      <div class="hero-btns">
+        <button class="btn-primary" onclick="scrollTo('#booking')">🗺️ Find a Guide</button>
+        <button class="btn-outline" onclick="scrollTo('#register')">Become a Guide →</button>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="stat-num">2,400<span>+</span></div>
+          <div class="stat-label">Local Guides</div>
+        </div>
+        <div>
+          <div class="stat-num">18<span>K</span></div>
+          <div class="stat-label">Trips Completed</div>
+        </div>
+        <div>
+          <div class="stat-num">4.9<span>★</span></div>
+          <div class="stat-label">Avg. Rating</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="float-card">
+        <div class="float-icon" style="background:rgba(255,107,43,0.15)">🧭</div>
+        <div class="float-card-text">
+          <strong>Ravi, Old Delhi</strong>
+          <span>Spice Market Expert · 3 yrs</span>
+          <div class="stars">★★★★★ 4.9 (312 trips)</div>
+        </div>
+      </div>
+      <div class="float-card">
+        <div class="float-icon" style="background:rgba(205, 190, 166, 0.15)">📍</div>
+        <div class="float-card-text">
+          <strong>New Booking!</strong>
+          <span>Priya just booked Parvati in Nashik</span>
+          <div class="stars">2 mins ago</div>
+        </div>
+      </div>
+      <div class="float-card">
+        <div class="float-icon" style="background:rgba(255,107,43,0.15)">💬</div>
+        <div class="float-card-text">
+          <strong>Live Chat</strong>
+          <span>3 travelers chatting now</span>
+          <div class="stars">● Online</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="about-grid">
+      <div class="reveal">
+        <div class="section-label">The Idea</div>
+        <h2 class="section-title">Your Neighbour<br>Is Your Best<br><span class="accent">Travel Guide</span></h2>
+        <p class="section-body">Every neighbourhood has someone who knows it best — the student who grew up eating at
+          that tiny tea stall, the aunty who knows every shortcut, the shopkeeper with stories from decades past. We
+          connect you with them.</p>
+        <p class="section-body" style="margin-top:1rem;">No agency markup. No tourist traps. Just real people, real
+          places, real stories.</p>
+        <button class="btn-primary" style="margin-top:2rem;" onclick="scrollTo('#register')">Join as a Guide</button>
+      </div>
+      <div class="about-img-wrap reveal">
+        <div class="about-mosaic">
+          <div class="mosaic-card tall">
+            <div class="mosaic-big-icon">🏡</div>
+            <h4>Hyper-Local Knowledge</h4>
+            <p>Guides know streets that don't appear on Google Maps — the real soul of a place.</p>
+          </div>
+          <div class="mosaic-card">
+            <div class="mosaic-big-icon">✅</div>
+            <h4>Verified Profiles</h4>
+            <p>Every guide is ID-verified and community-reviewed.</p>
+          </div>
+          <div class="mosaic-card">
+            <div class="mosaic-big-icon">⏱️</div>
+            <h4>Hourly Booking</h4>
+            <p>Book for 1 hour or an entire day. You decide.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features">
+    <div style="text-align:center; max-width:600px; margin:0 auto;" class="reveal">
+      <div class="section-label">Platform Features</div>
+      <h2 class="section-title">Everything You Need for a<br><span class="accent">Perfect Local Trip</span></h2>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card reveal">
+        <div class="feature-icon">💬</div>
+        <h3>Instant Chat</h3>
+        <p>Message your guide before booking. Ask questions, share your interests, plan your route together in
+          real-time.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">📅</div>
+        <h3>Easy Booking</h3>
+        <p>Book a guide in under 60 seconds. Pick your date, time, and neighbourhood. Instant confirmation.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">🛡️</div>
+        <h3>Verified Profiles</h3>
+        <p>Every guide is Aadhaar-verified with community reviews, trip history, and a trust score you can count on.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">⏰</div>
+        <h3>Hourly System</h3>
+        <p>Pay only for the time you need. No hidden fees. Hourly rates set fairly by the guides themselves.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">🗺️</div>
+        <h3>Route Planning</h3>
+        <p>Your guide prepares a custom route based on your interests — food, history, art, shopping or all of it.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">⭐</div>
+        <h3>Reviews & Ratings</h3>
+        <p>Honest, transparent reviews from real travellers. Rate your experience and help the community grow.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">🔔</div>
+        <h3>Live Updates</h3>
+        <p>Real-time location sharing, trip updates and notifications so you're always connected and secure.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">💳</div>
+        <h3>Safe Payments</h3>
+        <p>UPI, card or cash — pay securely through the app. Guides get paid instantly after each trip.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE REGISTRATION -->
+  <section id="register">
+    <div class="register-wrap">
+      <div class="reveal">
+        <div class="section-label">Be a Guide</div>
+        <h2 class="section-title">Turn Your<br>Gully Into<br><span class="accent">Gold</span></h2>
+        <p class="section-body">You don't need a degree. You need to love your neighbourhood. Students, homemakers,
+          retired professionals, local shopkeepers — anyone can be a Gully Guide.</p>
+        <div class="guide-types">
+          <div class="guide-type-badge">
+            <span class="gt-icon">🎓</span>
+            <div class="gt-text">
+              <strong>Students</strong>
+              <span>Earn while exploring — perfect side income between classes</span>
+            </div>
+          </div>
+          <div class="guide-type-badge">
+            <span class="gt-icon">🏠</span>
+            <div class="gt-text">
+              <strong>Homemakers</strong>
+              <span>Share your locality's stories on your own schedule</span>
+            </div>
+          </div>
+          <div class="guide-type-badge">
+            <span class="gt-icon">🧑‍💼</span>
+            <div class="gt-text">
+              <strong>Locals & Professionals</strong>
+              <span>Retired teachers, shopkeepers, culture enthusiasts</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="form-card reveal">
+        <div class="form-title">Register ✨</div>
+        <form onsubmit="handleFormSubmit(event, 'guide')">
+          <div class="form-row">
+            <div class="form-group">
+              <label>First Name</label>
+              <input type="text" placeholder="Ramesh" required>
+            </div>
+            <div class="form-group">
+              <label>Last Name</label>
+              <input type="text" placeholder="Sharma" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" placeholder="+91 98765 43210" required>
+          </div>
+          <div class="form-group">
+            <label>City / Neighbourhood</label>
+            <input type="text" placeholder="Nashik, Peth Area" required>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Guide Type</label>
+              <select required>
+                <option value="" disabled selected>Select type</option>
+                <option>Student</option>
+                <option>Homemaker</option>
+                <option>Local Resident</option>
+                <option>Retired Professional</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Language(s)</label>
+              <input type="text" placeholder="Hindi, Marathi, English">
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Your Specialty (optional)</label>
+            <textarea placeholder="e.g. Street food trails, historical temples, local markets..."></textarea>
+          </div>
+          <button type="submit" class="form-submit">Submit Application 🚀</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section id="booking">
+    <div style="text-align:center; max-width:600px; margin:0 auto 0;" class="reveal">
+      <div class="section-label">Book a Guide</div>
+      <h2 class="section-title">Find Your<br><span class="accent">Perfect Guide</span></h2>
+    </div>
+    <div class="booking-wrap reveal">
+      <div class="booking-card">
+        <div class="booking-header">
+          <div>
+            <h3>Plan Your Gully Trip</h3>
+            <p>Fill in the details and we'll match you with the best local guide</p>
+          </div>
+          <div class="booking-icon">🧭</div>
+        </div>
+        <div class="booking-body">
+          <form onsubmit="handleFormSubmit(event, 'booking')">
+            <div class="booking-grid">
+              <div>
+                <div class="booking-step-label">📍 Location</div>
+                <input type="text" placeholder="e.g. Peth, Nashik">
+              </div>
+              <div>
+                <div class="booking-step-label">📅 Date</div>
+                <input type="date">
+              </div>
+              <div>
+                <div class="booking-step-label">⏰ Duration</div>
+                <select>
+                  <option>1 Hour</option>
+                  <option selected>2 Hours</option>
+                  <option>3 Hours</option>
+                  <option>Half Day (4 hrs)</option>
+                  <option>Full Day</option>
+                </select>
+              </div>
+            </div>
+            <div class="booking-grid" style="margin-bottom:0">
+              <div>
+                <div class="booking-step-label">🌍 Language Preference</div>
+                <select>
+                  <option>Hindi</option>
+                  <option>Marathi</option>
+                  <option>English</option>
+                  <option>Any</option>
+                </select>
+              </div>
+              <div>
+                <div class="booking-step-label">🎯 Interest</div>
+                <select>
+                  <option>Food & Street Eats</option>
+                  <option>History & Culture</option>
+                  <option>Shopping & Markets</option>
+                  <option>Photography Walk</option>
+                  <option>Everything!</option>
+                </select>
+              </div>
+              <div>
+                <div class="booking-step-label">👥 Group Size</div>
+                <select>
+                  <option>Solo</option>
+                  <option>2 people</option>
+                  <option>3-5 people</option>
+                  <option>6+ people</option>
+                </select>
+              </div>
+            </div>
+            <div>
+              <div class="booking-step-label" style="margin-top:1.5rem">⏱️ Preferred Start Time</div>
+              <div class="time-slots">
+                <div class="time-slot" onclick="selectSlot(this)">6:00 AM</div>
+                <div class="time-slot" onclick="selectSlot(this)">7:00 AM</div>
+                <div class="time-slot active" onclick="selectSlot(this)">8:00 AM</div>
+                <div class="time-slot" onclick="selectSlot(this)">9:00 AM</div>
+                <div class="time-slot" onclick="selectSlot(this)">10:00 AM</div>
+                <div class="time-slot" onclick="selectSlot(this)">11:00 AM</div>
+                <div class="time-slot" onclick="selectSlot(this)">2:00 PM</div>
+                <div class="time-slot" onclick="selectSlot(this)">3:00 PM</div>
+                <div class="time-slot" onclick="selectSlot(this)">4:00 PM</div>
+                <div class="time-slot" onclick="selectSlot(this)">5:00 PM</div>
+                <div class="time-slot" onclick="selectSlot(this)">6:00 PM</div>
+              </div>
+            </div>
+          </form>
+        </div>
+        <div class="booking-footer">
+          <button class="btn-primary" onclick="handleFormSubmit(event, 'booking')">Find My Guide 🗺️</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials">
+    <div style="text-align:center; max-width:600px; margin:0 auto;" class="reveal">
+      <div class="section-label">Real Stories</div>
+      <h2 class="section-title">What Travellers<br><span class="accent">Are Saying</span></h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card reveal">
+        <div class="testi-quote">"</div>
+        <p class="testi-text">I visited Nashik three times as a tourist and never knew about the old Peth area. Kavita
+          showed me 300-year-old wadas and fed me the best misal of my life. This app changed the way I travel.</p>
+        <div class="testi-author">
+          <div class="testi-avatar">A</div>
+          <div>
+            <div class="testi-name">Arjun Mehta</div>
+            <div class="testi-loc">Mumbai → Nashik</div>
+            <div class="testi-stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="testi-quote">"</div>
+        <p class="testi-text">As a solo female traveller, I was nervous. But my guide Sunita was incredible — she
+          introduced me to local women artisans and even invited me for chai at her home. Absolutely magical.</p>
+        <div class="testi-author">
+          <div class="testi-avatar">P</div>
+          <div>
+            <div class="testi-name">Priya Nair</div>
+            <div class="testi-loc">Bangalore → Pune</div>
+            <div class="testi-stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="testi-quote">"</div>
+        <p class="testi-text">I'm a photography enthusiast and my guide knew every golden-hour spot, every colourful
+          wall, every vendor with the most photogenic stall. It was like having a co-creator. Worth every rupee.</p>
+        <div class="testi-author">
+          <div class="testi-avatar">R</div>
+          <div>
+            <div class="testi-name">Rohan Das</div>
+            <div class="testi-loc">Delhi → Varanasi</div>
+            <div class="testi-stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="testi-quote">"</div>
+        <p class="testi-text">I'm a homemaker from Nashik now earning ₹800–1200 per hour sharing my city's history.
+          Gully Guide gave me purpose, income, and the most heartwarming conversations with travellers from across
+          India.</p>
+        <div class="testi-author">
+          <div class="testi-avatar">S</div>
+          <div>
+            <div class="testi-name">Sarita Kulkarni</div>
+            <div class="testi-loc">Gully Guide, Nashik</div>
+            <div class="testi-stars">⭐ Top Rated Guide</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="contact-wrap">
+      <div class="reveal">
+        <div class="section-label">Get In Touch</div>
+        <h2 class="section-title">Let's Make<br>Travel More<br><span class="accent">Human</span></h2>
+        <p class="section-body">Have a question, partnership idea, or just want to say hello? We'd love to hear from
+          you.</p>
+        <div class="contact-info-items">
+          <div class="contact-info-item">
+            <span class="ci-icon">📧</span>
+            <div>
+              <div class="ci-label">Email</div>
+              <div class="ci-val">hello@gullyguide.in</div>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <span class="ci-icon">📞</span>
+            <div>
+              <div class="ci-label">Phone</div>
+              <div class="ci-val">+91 98765 00001</div>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <span class="ci-icon">📍</span>
+            <div>
+              <div class="ci-label">Headquartered in</div>
+              <div class="ci-val">Nashik, Maharashtra</div>
+            </div>
+          </div>
+        </div>
+        <div class="social-row">
+          <a class="social-btn" href="#" title="Instagram">📸</a>
+          <a class="social-btn" href="#" title="Twitter">🐦</a>
+          <a class="social-btn" href="#" title="WhatsApp">💬</a>
+          <a class="social-btn" href="#" title="LinkedIn">💼</a>
+        </div>
+      </div>
+      <div class="form-card reveal">
+        <div class="form-title">Send us a Message</div>
+        <form onsubmit="handleFormSubmit(event, 'contact')">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Your Name</label>
+              <input type="text" placeholder="Ramesh Kumar" required>
+            </div>
+            <div class="form-group">
+              <label>Phone / Email</label>
+              <input type="text" placeholder="+91 or email" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Subject</label>
+            <select>
+              <option>General Inquiry</option>
+              <option>Partnership</option>
+              <option>Guide Support</option>
+              <option>Traveller Support</option>
+              <option>Media & Press</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea placeholder="Tell us what's on your mind..." style="min-height:130px;" required></textarea>
+          </div>
+          <button type="submit" class="form-submit">Send Message ✉️</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">Gully<span>Guide</span></div>
+    <p>© 2025 GullyGuide. Made with ❤️ in Nashik, Maharashtra.</p>
+    <div class="footer-links">
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="#">Safety</a>
+      <a href="#">Blog</a>
+    </div>
+  </footer>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+
+</body>
+
+</html>
